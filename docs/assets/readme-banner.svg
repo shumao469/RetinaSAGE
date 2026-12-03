@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="365" viewBox="0 0 1200 365" role="img" aria-labelledby="title description">
+  <title id="title">RetinaSAGE</title>
+  <desc id="description">Original schematic illustration of video input, sparse frame selection and classification. The illustration does not contain research images or results.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0c1821"/>
+      <stop offset="1" stop-color="#162d37"/>
+    </linearGradient>
+    <radialGradient id="illumination" cx="0.72" cy="0.49" r="0.54">
+      <stop offset="0" stop-color="#3c9c97" stop-opacity="0.19"/>
+      <stop offset="1" stop-color="#3c9c97" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aperture" cx="0.66" cy="0.47" r="0.64">
+      <stop offset="0" stop-color="#295d67"/>
+      <stop offset="1" stop-color="#173039"/>
+    </radialGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#82adb1"/>
+    </pattern>
+    <clipPath id="field-clip"><circle cx="640" cy="154" r="49"/></clipPath>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 1.5 L7 4.5 L2 7.5" fill="none" stroke="#8fb8bb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="363" rx="24" fill="url(#background)" stroke="#506772" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="361" rx="23" fill="url(#illumination)"/>
+  <rect x="550" y="48" width="592" height="240" fill="url(#grid)" opacity="0.14"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M62 91 H119" stroke="#67d6c0" stroke-width="3" stroke-linecap="round"/>
+    <text x="59" y="177" font-size="78" font-weight="700" letter-spacing="-4" fill="#f6fbfb">Retina<tspan fill="#75dfc8">SAGE</tspan></text>
+    <text x="63" y="221" font-size="24" fill="#c1d7db">Retinal video classification</text>
+  </g>
+
+  <g fill="none" stroke="#8fb8bb" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M706 154 H759"/>
+    <path d="M911 154 H967"/>
+  </g>
+
+  <!-- Stylized optical field. All marks are original vector artwork. -->
+  <g fill="none" stroke="#83b8b6" stroke-width="1.6" stroke-linecap="round">
+    <path d="M583 111 V96 H598 M682 96 H697 V111 M697 197 V212 H682 M598 212 H583 V197"/>
+    <circle cx="640" cy="154" r="49" fill="url(#aperture)"/>
+    <circle cx="640" cy="154" r="43" stroke="#457a82" opacity="0.8"/>
+  </g>
+  <g clip-path="url(#field-clip)" stroke="#78cfc0" stroke-linecap="round" fill="none">
+    <path d="M650 153 C639 149 628 140 618 130 C610 122 604 117 592 115 M650 153 C659 143 667 140 682 135 M650 153 C641 164 631 171 613 180 M650 153 C661 163 669 169 688 177" stroke-width="2.6"/>
+    <path d="M635 145 C631 134 634 125 630 111 M619 131 C611 133 604 133 597 131 M659 145 C659 134 665 126 673 120 M638 166 C635 177 629 185 622 192 M626 174 C616 171 607 171 598 174 M663 165 C671 163 678 165 686 168" stroke-width="1.5" opacity="0.76"/>
+    <circle cx="650" cy="153" r="6" stroke="#b7f0df" stroke-width="1.55"/>
+  </g>
+
+  <!-- Generic selected observations, without measurements or frame-count claims. -->
+  <g stroke-width="1.6">
+    <rect x="776" y="112" width="54" height="70" rx="5" fill="#16323b" stroke="#4f737a"/>
+    <rect x="802" y="119" width="54" height="70" rx="5" fill="#1b3b43" stroke="#679a9b"/>
+    <rect x="832" y="127" width="54" height="70" rx="5" fill="#234650" stroke="#83c3be"/>
+    <rect x="842" y="138" width="34" height="38" rx="3" fill="#173640" stroke="#7ed5c7"/>
+    <path d="M850 157 H868 M859 148 V166" stroke="#8fe1d2" stroke-linecap="round"/>
+    <path d="M842 185 H856" stroke="#83c3be" stroke-linecap="round"/>
+    <circle cx="871" cy="185" r="2" fill="#8fe1d2"/>
+  </g>
+
+  <!-- Neutral classification glyph, with no scores or outcomes. -->
+  <g fill="none" stroke-width="1.6">
+    <path d="M1000 112 H1063 Q1069 112 1069 118 V190 Q1069 196 1063 196 H1000 Q994 196 994 190 V118 Q994 112 1000 112 Z" fill="#1e3d48" stroke="#7ca9ad"/>
+    <path d="M1007 128 H1042 M1025 150 H1054 M1025 174 H1054" stroke="#8db1b7" stroke-linecap="round"/>
+    <rect x="1007" y="144" width="12" height="12" rx="2" stroke="#87d8c9"/>
+    <rect x="1007" y="168" width="12" height="12" rx="2" stroke="#a4bec7"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#d9e7e9" text-anchor="middle" font-size="17">
+    <text x="640" y="253">Video input</text>
+    <text x="843" y="253">Frame selection</text>
+    <text x="1032" y="253">Classification</text>
+  </g>
+
+  <path d="M63 293 H1138" stroke="#3e5962" fill="none"/>
+  <text x="64" y="326" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#a9c3c7">Workflow illustration</text>
+</svg>
