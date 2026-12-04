@@ -4,8 +4,6 @@
 
 RetinaSAGE is a research implementation for static-anchored, quality-guided classification of retinal videos. The main pipeline pairs a fixed anchor (B1) with a quality-selected multiple-instance learning branch (MIL-4) and fits the final probability calibration on training-fold predictions. The banner is an original schematic.
 
-This repository is an authorized source snapshot of the [original RetinaSAGE repository at `5bb88e8`](https://github.com/taotao9029/RetinaSAGE/tree/5bb88e8e8307fdf42f1a91aac69c618258ae8fb7). It contains implementation files and portable configuration templates. The archived runs additionally require the study configuration, approved data, split and feature manifests, and the corresponding cached features and MIL-4 fold predictions. [Source and release scope](NOTICE.md)
-
 ## Data and weights
 
 | Resource | Role | Access |
